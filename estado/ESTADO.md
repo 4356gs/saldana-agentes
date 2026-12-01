@@ -1,6 +1,6 @@
 # ESTADO DEL EQUIPO
 
-Actualizado: 2026-11-26
+Actualizado: 2026-12-01 (números del 2026-11-26 salvo días: 79 hasta el control y 139 hasta el límite; caja y embudo sin cambios)
 Fase: 3 de la línea EE. UU. (Acta `actas/acta-activacion-eeuu.md`, APR-005). Track de LOIs en España en pausa desde el 19 nov (APR-004 B): sin trabajo ni recordatorios.
 Negocio: Saldaña Digital, fijado. Producto: Primera Respuesta para agentes y equipos inmobiliarios de EE. UU. con clientela hispanohablante.
 
