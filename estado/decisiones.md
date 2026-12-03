@@ -203,3 +203,16 @@ Una entrada por decisión relevante, con el formato siguiente. En la revisión s
 - Disenso: ninguno.
 - Resultado real:
 - Aprendizaje:
+
+## DEC-014 · 2026-12-03 · El CEO disuelve el equipo de agentes
+- Decidió: CEO (chat del 3 dic: "Vamos a cerrar esta iniciativa"; alcance confirmado: disolver el equipo entero y desactivar la sesión diaria). Registra la Directora.
+- Decisión:
+  - Se cierra la línea EE. UU. y el track de España. Se cancelan APR-001, 002, 003, 006 y 007 y OEF-001 a OEF-006.
+  - Se liberan los compromisos MOV-0001 y MOV-0002 (MOV-0003, MOV-0004). Caja final 3.000 USD, gastado 0.
+  - La sesión diaria automática queda desactivada.
+  - Acta: `actas/acta-disolucion-2026-12-03.md`.
+- Alternativas descartadas: cerrar solo la línea EE. UU. y mantener el equipo.
+- Resultado esperado: ninguno; cierre ordenado.
+- Disenso: ninguno registrado.
+- Resultado real: cerrado el 3 dic.
+- Aprendizaje: ver acta §4.
