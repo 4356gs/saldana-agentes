@@ -1,6 +1,6 @@
 # ESTADO DEL EQUIPO
 
-Actualizado: 2026-12-02 (números del 2026-11-26 salvo días: 78 hasta el control y 138 hasta el límite; caja y embudo sin cambios)
+Actualizado: 2026-12-03 (caja y embudo sin cambios desde el 26 nov; 77 días hasta el control y 137 hasta el límite). **Disparador 4 activado el 3 dic (DEC-013): reportes de tres líneas, sin lotes nuevos ni gasto nuevo hasta la próxima respuesta del CEO.**
 Fase: 3 de la línea EE. UU. (Acta `actas/acta-activacion-eeuu.md`, APR-005). Track de LOIs en España en pausa desde el 19 nov (APR-004 B): sin trabajo ni recordatorios.
 Negocio: Saldaña Digital, fijado. Producto: Primera Respuesta para agentes y equipos inmobiliarios de EE. UU. con clientela hispanohablante.
 
@@ -52,10 +52,10 @@ Subequipos: ninguno.
 1. 18 feb 2027: menos de 3 conversaciones serias y ningún cliente pagando — 84 días.
 2. 19 abr 2027: ningún cliente pagando — 144 días.
 3. 990 USD gastados sin ingresos — gastado 0.
-4. 7 días sin respuesta del CEO con un lote u OEF pendiente — el CEO respondió el 25 nov (APR-006/007); última respuesta del CEO: chat del 26 nov (DEC-012); OEF-004, 005 y 006 siguen sin reporte. Vence el 3 dic (corregido el 2 dic; antes se contaba desde el 25 nov).
+4. 7 días sin respuesta del CEO con un lote u OEF pendiente — el CEO respondió el 25 nov (APR-006/007); última respuesta del CEO: chat del 26 nov (DEC-012); OEF-004, 005 y 006 siguen sin reporte. **ACTIVADO el 3 dic (DEC-013).** Se levanta con la próxima respuesta del CEO en la bandeja.
 5. Queja formal por spam o mala reputación del dominio — ninguna.
 
 ## Próxima acción
 - Decidido el 26 nov (DEC-012): se envía desde saldanadigital.com, sin landing hasta el 15 dic, y el CEO hace ~4,5 h de la demo antes del 29 nov.
 - CEO, por orden: OEF-006 (33 min, delegable, límite 2 dic), OEF-004 (demo, límite 4 dic), OEF-005 (buzón, límite 4 dic) y pregunta 12. Sin las tres últimas, los lotes aprobados no salen el 7 dic.
-- Equipo: con OEF-006, redactar y pasar por riesgo el lote 1c antes del 4 dic; borrador de compean-group si OEF-006 D la confirma. Cuando lleguen dirección, teléfono y enlace al vídeo, sustituir marcas y cargar los 13 borradores en la carpeta de borradores de `cuenta_envio`. Nada se envía del 23 al 27 nov.
+- Equipo (en pausa por el disparador 4 hasta que el CEO responda): con OEF-006, redactar y pasar por riesgo el lote 1c antes del 4 dic; borrador de compean-group si OEF-006 D la confirma. Cuando lleguen dirección, teléfono y enlace al vídeo, sustituir marcas y cargar los 13 borradores en la carpeta de borradores de `cuenta_envio`. Nada se envía del 23 al 27 nov.

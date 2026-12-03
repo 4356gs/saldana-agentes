@@ -190,3 +190,16 @@ Una entrada por decisión relevante, con el formato siguiente. En la revisión s
 - Disenso: ninguno.
 - Resultado real:
 - Aprendizaje:
+
+## DEC-013 · 2026-12-03 · Se activa el disparador 4 del Acta EE. UU.
+- Decidió: la Directora, en aplicación del Acta EE. UU. §17.4.
+- Decisión:
+  - Han pasado 7 días desde la última respuesta del CEO (chat del 26 nov, DEC-012) con OEF-004, OEF-005 y OEF-006 pendientes; OEF-006 venció el 2 dic.
+  - El equipo pasa a reportes de tres líneas, no prepara lotes nuevos (tampoco el 1c) y congela el gasto nuevo. Los compromisos ya aprobados (MOV-0001, MOV-0002) se mantienen.
+  - APR-006 y APR-007 siguen aprobados con sus condiciones (DEC-011). No se propone cierre de la línea: el §17.4 fija como consecuencia el modo de tres líneas; la decisión de pausar o cerrar es del CEO.
+  - Se levanta con la próxima respuesta del CEO en la bandeja.
+- Alternativas descartadas: redactar ya una propuesta de cierre (prematura: ningún disparador de resultados, el 1 o el 2, se ha cumplido; aún no se ha enviado nada).
+- Resultado esperado y plazo: respuesta del CEO antes del 4 dic para mantener el envío del 7–8 dic.
+- Disenso: ninguno.
+- Resultado real:
+- Aprendizaje:
